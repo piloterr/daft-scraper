@@ -11,7 +11,7 @@ The **Piloterr Daft Scraper API** lets you extract public data from Daft as **cl
 - **Daft Property API** — One daft.ie property.
 - **Daft Search API** — Property listings on daft.ie.
 
-Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
+Use it for property price monitoring, market analytics, investment sourcing or rental yield models.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
@@ -367,11 +367,11 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 
 ## Practical use cases
 
-- **Price monitoring** — Track prices, promotions and availability over time to react to competitors.
-- **Assortment & catalog tracking** — Follow new products, delisted items and category changes.
-- **Competitor analysis** — Benchmark ranges, brands and positioning across retailers.
-- **Product research** — Spot best-sellers and trends from search results.
-- **Catalog enrichment** — Pull titles, images and attributes into your PIM or marketplace listings.
+- **Price monitoring** — Track asking prices and price drops per area.
+- **Market analytics** — Measure inventory, days on market and price per m² / sqft.
+- **Investment sourcing** — Detect undervalued properties as soon as they are listed.
+- **Rental yield models** — Combine sale and rent listings to estimate yields.
+- **Proptech products** — Power portals, valuation tools and alerts with structured listings.
 
 ## Why Piloterr?
 
@@ -429,12 +429,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
-- [Jobs Scraper API](https://github.com/piloterr/jobs-scraper)
-- [About You Scraper API](https://github.com/piloterr/aboutyou-scraper)
-- [Action Scraper API](https://github.com/piloterr/action-scraper)
-- [Adidas Scraper API](https://github.com/piloterr/adidas-scraper)
-- [Aeromotors Scraper API](https://github.com/piloterr/aeromotors-scraper)
-- [Aldi Scraper API](https://github.com/piloterr/aldi-scraper)
+- [Apartments Scraper API](https://github.com/piloterr/apartments-scraper)
+- [Argenprop Scraper API](https://github.com/piloterr/argenprop-scraper)
+- [Centris Scraper API](https://github.com/piloterr/centris-scraper)
+- [Domain.com.au Scraper API](https://github.com/piloterr/domaincomau-scraper)
+- [Fotocasa Scraper API](https://github.com/piloterr/fotocasa-scraper)
+- [Funda Scraper API](https://github.com/piloterr/funda-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
